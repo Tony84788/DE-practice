@@ -1,0 +1,6 @@
+pandas
+pyarrow
+jupyter
+pgcli
+sqlalchemy 
+psycopg[binary,pool]
